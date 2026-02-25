@@ -27,12 +27,12 @@ load_dotenv()
 # ─────────────────────────────────────────────
 GROQ_API_KEY  = groq_api_key = st.secrets["GROQ_API_KEY"]
 GROQ_API_BASE = os.getenv("GROQ_API_BASE", "https://api.groq.com/openai/v1")
-GROQ_MODEL    = os.getenv("GROQ_MODEL", "llama3-70b-8192")
+GROQ_MODEL = "llama-3.3-70b-versatile"
 GROQ_FALLBACK_MODEL = os.getenv("GROQ_FALLBACK_MODEL", "llama-3.3-70b-versatile")
 REQUEST_TIMEOUT = 60
 
 if not GROQ_API_KEY:
-    raise RuntimeError("GROQ_API_KEY is not set. Add it to your .env file.")
+   raise RuntimeError("GROQ_API_KEY is not set. Add it to Streamlit secrets.")
 
 
 # ─────────────────────────────────────────────
